@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGNUP PAGE</title>
+    <style>div{margin:100px 450px;background-color: transparent;padding:50px;border-radius: 5px;box-shadow: 1px 1px 5px black;}
+        input{width:100%;border-radius: 5px;padding:7px;background-color: transparent;}
+        input[type="submit"]{width:100%;;background-color:rgb(13, 110, 253);color:rgb(255, 255, 255);font-size: 15px;}
+        label{font-size:20px}
+        body{background-color: rgb(230,230,230);
+            }
+    </style>
+</head>
+<body>
+    
+        <div>
+    <form action="login.html">
+        <center><h2>Signup Form</h2></center>
+        <label for="username">Username</label><br>
+        <input type="text" id="username" required minlength="3"><br><br>
+
+        
+        <label for="email">Email</label><br>
+        <input type="email" id="email" required pattern="[a-z]+@gmail.com" title="abc@gmail.com"><br><br>
+
+        <label for="phone number">Phone Number</label><br>
+        <input type="tel" id="phone number" required minlength="10" maxlength="10"><br><br>
+
+        
+        <label for="password">Password</label><br>
+        <input type="password" id="password" required minlength="8">
+        <br><br>
+
+        <input type="submit" value="Signup"></button><br>
+       <center> <p>Already have an Account
+        <a href="login.html">Login</a></p></center>
+
+
+    </form>
+</div>
+</body>
+</html>
